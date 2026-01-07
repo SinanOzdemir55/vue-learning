@@ -12,6 +12,9 @@
     </nav>
      <nav class="nav">
       <RouterLink to="/FetchRepos">Repos</RouterLink>
+    </nav>  
+    <nav class="nav">
+      <RouterLink to="/Tutor">Tutor</RouterLink>
     </nav>
   </div>
 
